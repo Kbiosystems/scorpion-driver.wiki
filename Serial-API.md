@@ -15,3 +15,23 @@ The serial port connection needs to be configured as follows:
 * **Parity:** none
 * **Stop bits:** 1
 * **Flow control:** none
+
+## Commands
+
+The Scorpion has two types of commands: **Action Commands** and **Query Commands**.
+
+### Action Commands
+
+Action commands tell the instrument to perform a specified movement. A command that is successfully sent to the instrument is responded to immediately with **ok**`<cr>`. Commands that are invalid or unsuccessfully sent to the instrument are responded to with **err**`<cr>`.
+
+After an action command is sent you can query the instrument for its status using the **[[Status Query|Status Query]]** command until the instrument is no longer busy before sending the next action command. 
+_**IMPORTANT:** It is recommended you wait 200-500 ms after sending the action command before you query the instrument for its status._
+
+The following is a list of the currently supported actions. Click on the link to be taken to a page describing the command purpose and how to use it
+
+* **[[Initialize|Initialize Action]]**
+* **[[Get Plate|Get Plate Action]]**
+* **[[Replace Plate|Replace Plate Action]]**
+* **[[Finish Run|Finish Run Action]]**
+
+### Query Commands
