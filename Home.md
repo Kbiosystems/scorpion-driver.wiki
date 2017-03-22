@@ -2,4 +2,4 @@
 
 Start at one of these locations:
 
-* Learn about the Serial API [[here|Serial API]].
+* Learn about the Scorpion's Serial API [[here|Serial API]].
