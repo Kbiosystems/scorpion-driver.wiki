@@ -32,7 +32,7 @@ The following is a list of the currently supported actions. Click on the link to
 * **[[Initialize|Initialize Action]]**
 * **[[Get Plate|Get Plate Action]]**
 * **[[Return Plate|Return Plate Action]]**
-* **[[Finish Run|Finish Run Action]]**
+* **[[Finish/Plate Away|Plate Away Action]]**
 
 ### Query Commands
 
