@@ -11,4 +11,4 @@ This command retrieves a plate from **Hotel 1** and places it in the transfer po
 2. Closes grippers and moves the arm to the transfer position.
 3. Opens arm grippers and moves the arm to a safe position.
 
-The **[[Get Plate|Get Plate Action]]** command works together with the **[[Return Plate|Return Plate Action]]** to return a plate and retrieve a plate from the next stack. This forms the basic command loop for the Scorpion instrument.
+The **[[Get Plate|Get Plate Command]]** command works together with the **[[Return Plate|Return Plate Command]]** to return a plate and retrieve a plate from the next stack. This forms the basic command loop for the Scorpion instrument.
