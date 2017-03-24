@@ -10,7 +10,7 @@ The status query requests the current run status of the Scorpion instrument. The
 
 **0** = Idle (this is the default, non-running state)
 
-**2** = Errored (can be cleared with the **[[Initialize Command|Initialize Action]]**)
+**2** = Errored (can be cleared with the **[[Initialize Command|Initialize Command]]**)
 
 **4** = Busy/Running
 
