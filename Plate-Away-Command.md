@@ -8,4 +8,4 @@
 
 Pushes the plate under **Hotel 2** into the stack.
 
-This command effectively ends the **[[Get Plate|Get Plate Action]]** -> **[[Return Plate|Return Plate Action]]** command loop and is typically reserved for the last plate in a process.
+This command effectively ends the **[[Get Plate|Get Plate Command]]** -> **[[Return Plate|Return Plate Command]]** command loop and is typically reserved for the last plate in a process.
