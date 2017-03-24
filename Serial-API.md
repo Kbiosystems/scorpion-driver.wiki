@@ -22,7 +22,7 @@ The Scorpion API has two types of requests: **Commands** and **Querys**.
 
 ### Commands
 
-Commands tell the instrument to perform a specified movement or preform some action. A command that is successfully sent to the instrument is responded to immediately with **ok**`<cr>`. Commands that are invalid or unsuccessfully sent to the instrument are responded to with **err**`<cr>`.
+Commands tell the instrument to perform a specified movement or other action. A command that is successfully sent to the instrument is responded to immediately with **ok**`<cr>`. Commands that are invalid or unsuccessfully sent to the instrument are responded to with **err**`<cr>`.
 
 After a command is sent you can query the instrument for its status using the **[[Status Query|Status Query]]**, until the instrument is no longer busy, before sending the next action command. 
 _**IMPORTANT:** It is recommended you wait 200-500 ms after sending the command before you query the instrument for its status. This gives the instrument time to update its status internally._
