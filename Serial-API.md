@@ -22,7 +22,7 @@ The Scorpion API has two types of requests: **Commands** and **Querys**.
 
 ### Commands
 
-Commands tell the instrument to perform a specified movement or other action. A command that is successfully sent to the instrument is responded to immediately with **ok**`<cr>`. Commands that are invalid or unsuccessfully sent to the instrument are responded to with **err**`<cr>`.
+Commands tell the instrument to perform a specified movement or other action. A command that is successfully sent to the instrument is responded to immediately with `ok<cr>`. Commands that are invalid or unsuccessfully sent to the instrument are responded to with `err<cr>`.
 
 After a command is sent you can query the instrument for its status using the **[[Status Query|Status Query]]**, until the instrument is no longer busy, before sending the next action command. 
 _**IMPORTANT:** It is recommended you wait 200-500 ms after sending the command before you query the instrument for its status. This gives the instrument time to update its status internally._
@@ -42,7 +42,7 @@ The following is a list of the currently supported commands. Click on the link t
 
 ### Queries
 
-Queries are used to request information from the Scorpion instrument regarding its current state. A query that is successfully sent to the instrument will respond with the requested information. The format of this information depends on the query sent. Queries that are invalid or unsuccessfully sent to the instrument are responded to with **err**`<cr>`.
+Queries are used to request information from the Scorpion instrument regarding its current state. A query that is successfully sent to the instrument will respond with the requested information. The format of this information depends on the query sent. Queries that are invalid or unsuccessfully sent to the instrument are responded to with `err<cr>`.
 
 The two most important queries are the **[[Status Query|Status Query]]** and **[[Error Query|Error Query]]** as they will be used most frequently during normal operation of the instrument. A full list of queries is below.
 
