@@ -33,6 +33,12 @@ The following is a list of the currently supported commands. Click on the link t
 * **[[Get Plate|Get Plate Command]]**
 * **[[Return Plate|Return Plate Command]]**
 * **[[Finish/Plate Away|Plate Away Command]]**
+* **[[Set Transfer Position|Set Transfer Position Command]]**
+* **[[Set Arm Safe Position|Set Transfer Position Command]]**
+* **[[Set Arm Speed|Set Arm Speed Command]]**
+* **[[Test Transfer|Test Transfer Command]]**
+* **[[Jog to Target|Jog to Target Command]]**
+* **[[Jog to Home|Jog to Home Command]]**
 
 ### Queries
 
@@ -40,5 +46,9 @@ Queries are used to request information from the Scorpion instrument regarding i
 
 The two most important queries are the **[[Status Query|Status Query]]** and **[[Error Query|Error Query]]** as they will be used most frequently during normal operation of the instrument. A full list of queries is below.
 
+* **[[Firmware Version Query|Firmware Version Query]]**
 * **[[Status Query|Status Query]]**
 * **[[Error Query|Error Query]]**
+* **[[Transfer Position Query|Transfer Position Query]]**
+* **[[Safe Position Query|Safe Position Query]]**
+* **[[Arm Speed Query|Arm Speed Query]]**
