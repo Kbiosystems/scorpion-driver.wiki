@@ -39,6 +39,7 @@ The following is a list of the currently supported commands. Click on the link t
 * **[[Set Arm Speed|Set Arm Speed Command]]**
 * **[[Set Drop Position|Set Drop Position Command]]**
 * **[[Set Plate Height|Set Plate Height Command]]**
+* **[[Set Mode|Set Mode Command]]**
 * **[[Test Transfer|Test Transfer Command]]**
 * **[[Jog to Target|Jog to Target Command]]**
 * **[[Jog to Home|Jog to Home Command]]**
