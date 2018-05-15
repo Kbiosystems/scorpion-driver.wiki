@@ -8,5 +8,6 @@
 * [[Prime Stack Command|Prime Stack Command]]
 * [[Set Transfer Position Command|Set Transfer Position Command]]
 * [[Set Arm Safe Position|Set Arm Safe Position]]
+* [[Set Arm Speed Command|Set Arm Speed Command]]
 * [[Status Query|Status Query]]
 * [[Error Query|Error Query]]
