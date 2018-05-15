@@ -14,5 +14,6 @@
 * [[Set Mode Command|Set Mode Command]]
 * [[Test Transfer Command|Test Transfer Command]]
 * [[Jog to Target Command|Jog to Target Command]]
+* [[Jog to Home Command|Jog to Home Command]]
 * [[Status Query|Status Query]]
 * [[Error Query|Error Query]]
