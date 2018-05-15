@@ -15,5 +15,6 @@
 * [[Test Transfer Command|Test Transfer Command]]
 * [[Jog to Target Command|Jog to Target Command]]
 * [[Jog to Home Command|Jog to Home Command]]
+* [[Abort Command|Abort Command]]
 * [[Status Query|Status Query]]
 * [[Error Query|Error Query]]
