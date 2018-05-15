@@ -9,5 +9,6 @@
 * [[Set Transfer Position Command|Set Transfer Position Command]]
 * [[Set Arm Safe Position|Set Arm Safe Position]]
 * [[Set Arm Speed Command|Set Arm Speed Command]]
+* [[Set Drop Position Command|Set Drop Position Command]]
 * [[Status Query|Status Query]]
 * [[Error Query|Error Query]]
