@@ -6,5 +6,4 @@
 
 ### Description
 
-The arm will jog 1 transfer increment towards the target device. This command only works after a ‘G4’ command or a ‘T’ command. If the transfer position is already at the maximum (255) then the command will 
-return ‘err<cr>’
+The arm will jog 1 transfer increment towards the target device. This command only works after a `G4` command or a `T` command. If the transfer position is already at the maximum (255) then the command will return `err<cr>`
