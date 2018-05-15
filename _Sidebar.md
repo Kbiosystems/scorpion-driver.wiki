@@ -13,5 +13,6 @@
 * [[Set Plate Height Command|Set Plate Height Command]]
 * [[Set Mode Command|Set Mode Command]]
 * [[Test Transfer Command|Test Transfer Command]]
+* [[Jog to Target Command|Jog to Target Command]]
 * [[Status Query|Status Query]]
 * [[Error Query|Error Query]]
