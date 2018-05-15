@@ -5,5 +5,6 @@
 * [[Get Plate Command|Get Plate Command]]
 * [[Return Plate Command|Return Plate Command]]
 * [[Finish/Plate Away Command|Plate Away Command]]
+* [[Prime Stack Command|Prime Stack Command]]
 * [[Status Query|Status Query]]
 * [[Error Query|Error Query]]
