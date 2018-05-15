@@ -7,5 +7,6 @@
 * [[Finish/Plate Away Command|Plate Away Command]]
 * [[Prime Stack Command|Prime Stack Command]]
 * [[Set Transfer Position Command|Set Transfer Position Command]]
+* [[Set Arm Safe Position|Set Arm Safe Position]]
 * [[Status Query|Status Query]]
 * [[Error Query|Error Query]]
