@@ -33,9 +33,12 @@ The following is a list of the currently supported commands. Click on the link t
 * **[[Get Plate|Get Plate Command]]**
 * **[[Return Plate|Return Plate Command]]**
 * **[[Finish/Plate Away|Plate Away Command]]**
+* **[[Prime Stack (lidded mode)|Prime Stack Command]]**
 * **[[Set Transfer Position|Set Transfer Position Command]]**
 * **[[Set Arm Safe Position|Set Transfer Position Command]]**
 * **[[Set Arm Speed|Set Arm Speed Command]]**
+* **[[Set Drop Position|Set Drop Position Command]]**
+* **[[Set Plate Height|Set Plate Height Command]]**
 * **[[Test Transfer|Test Transfer Command]]**
 * **[[Jog to Target|Jog to Target Command]]**
 * **[[Jog to Home|Jog to Home Command]]**
@@ -53,3 +56,5 @@ The two most important queries are the **[[Status Query|Status Query]]** and **[
 * **[[Transfer Position Query|Transfer Position Query]]**
 * **[[Safe Position Query|Safe Position Query]]**
 * **[[Arm Speed Query|Arm Speed Query]]**
+* **[[Drop Position Query|Drop Position Query]]**
+* **[[Plate Height Query|Plate Height Query]]**
