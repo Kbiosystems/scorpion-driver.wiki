@@ -35,7 +35,7 @@ The following is a list of the currently supported commands. Click on the link t
 * **[[Finish/Plate Away|Plate Away Command]]**
 * **[[Prime Stack (lidded mode)|Prime Stack Command]]**
 * **[[Set Transfer Position|Set Transfer Position Command]]**
-* **[[Set Arm Safe Position|Set Transfer Position Command]]**
+* **[[Set Arm Safe Position|Set Arm Safe Position]]**
 * **[[Set Arm Speed|Set Arm Speed Command]]**
 * **[[Set Drop Position|Set Drop Position Command]]**
 * **[[Set Plate Height|Set Plate Height Command]]**
