@@ -39,6 +39,7 @@ The following is a list of the currently supported commands. Click on the link t
 * **[[Test Transfer|Test Transfer Command]]**
 * **[[Jog to Target|Jog to Target Command]]**
 * **[[Jog to Home|Jog to Home Command]]**
+* **[[Abort|Abort Command]]**
 
 ### Queries
 
