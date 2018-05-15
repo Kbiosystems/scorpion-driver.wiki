@@ -10,5 +10,6 @@
 * [[Set Arm Safe Position|Set Arm Safe Position]]
 * [[Set Arm Speed Command|Set Arm Speed Command]]
 * [[Set Drop Position Command|Set Drop Position Command]]
+* [[Set Plate Height Command|Set Plate Height Command]]
 * [[Status Query|Status Query]]
 * [[Error Query|Error Query]]
