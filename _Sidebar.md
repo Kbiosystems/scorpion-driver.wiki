@@ -11,5 +11,6 @@
 * [[Set Arm Speed Command|Set Arm Speed Command]]
 * [[Set Drop Position Command|Set Drop Position Command]]
 * [[Set Plate Height Command|Set Plate Height Command]]
+* [[Set Mode Command|Set Mode Command]]
 * [[Status Query|Status Query]]
 * [[Error Query|Error Query]]
